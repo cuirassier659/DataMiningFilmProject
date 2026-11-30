@@ -39,7 +39,8 @@ def main() -> None:
                         shutil.copyfileobj(src, dst)
                     print(f"Extracted {member}")
     finally:
-        archive_path.unlink(missing_ok=True)
+        if archive_path.exists():
+            archive_path.unlink()
 
     if not ratings.exists():
         raise RuntimeError("ratings.dat not found in the downloaded archive")
