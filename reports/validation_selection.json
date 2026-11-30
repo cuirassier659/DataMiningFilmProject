@@ -1,0 +1,258 @@
+{
+  "selected": {
+    "item_knn": {
+      "k": 20,
+      "min_support": 10,
+      "shrinkage": 0
+    },
+    "matrix_factorization": {
+      "factors": 20,
+      "reg": 0.02,
+      "epochs": 30,
+      "lr": 0.005
+    }
+  },
+  "search": {
+    "item_knn": [
+      {
+        "config": {
+          "k": 20,
+          "min_support": 3,
+          "shrinkage": 0
+        },
+        "ndcg": 0.001624008260662159,
+        "recall": 0.0001977191104922243,
+        "rmse": 0.9758197423176047
+      },
+      {
+        "config": {
+          "k": 20,
+          "min_support": 3,
+          "shrinkage": 20
+        },
+        "ndcg": 0.0014589592733386322,
+        "recall": 0.00017666647891327692,
+        "rmse": 0.9629337759196818
+      },
+      {
+        "config": {
+          "k": 20,
+          "min_support": 10,
+          "shrinkage": 0
+        },
+        "ndcg": 0.0029965684003675458,
+        "recall": 0.0002719040313559897,
+        "rmse": 0.9710703224523616
+      },
+      {
+        "config": {
+          "k": 20,
+          "min_support": 10,
+          "shrinkage": 20
+        },
+        "ndcg": 0.002862629898896068,
+        "recall": 0.00025085139977704227,
+        "rmse": 0.9674755112089533
+      },
+      {
+        "config": {
+          "k": 40,
+          "min_support": 3,
+          "shrinkage": 0
+        },
+        "ndcg": 0.0011666172862364122,
+        "recall": 0.00015982437365011902,
+        "rmse": 0.9688658085226288
+      },
+      {
+        "config": {
+          "k": 40,
+          "min_support": 3,
+          "shrinkage": 20
+        },
+        "ndcg": 0.0011666172862364122,
+        "recall": 0.00015982437365011902,
+        "rmse": 0.9588342301034213
+      },
+      {
+        "config": {
+          "k": 40,
+          "min_support": 10,
+          "shrinkage": 0
+        },
+        "ndcg": 0.0026309543554244048,
+        "recall": 0.00023400929451388442,
+        "rmse": 0.9665943125451737
+      },
+      {
+        "config": {
+          "k": 40,
+          "min_support": 10,
+          "shrinkage": 20
+        },
+        "ndcg": 0.0026309543554244048,
+        "recall": 0.00023400929451388442,
+        "rmse": 0.9636164673940936
+      },
+      {
+        "config": {
+          "k": 80,
+          "min_support": 3,
+          "shrinkage": 0
+        },
+        "ndcg": 0.0011666172862364122,
+        "recall": 0.00015982437365011902,
+        "rmse": 0.9669932522725192
+      },
+      {
+        "config": {
+          "k": 80,
+          "min_support": 3,
+          "shrinkage": 20
+        },
+        "ndcg": 0.0011666172862364122,
+        "recall": 0.00015982437365011902,
+        "rmse": 0.9581611883756426
+      },
+      {
+        "config": {
+          "k": 80,
+          "min_support": 10,
+          "shrinkage": 0
+        },
+        "ndcg": 0.0026309543554244048,
+        "recall": 0.00023400929451388442,
+        "rmse": 0.9659393301241744
+      },
+      {
+        "config": {
+          "k": 80,
+          "min_support": 10,
+          "shrinkage": 20
+        },
+        "ndcg": 0.0026309543554244048,
+        "recall": 0.00023400929451388442,
+        "rmse": 0.9631684135856818
+      }
+    ],
+    "matrix_factorization": [
+      {
+        "config": {
+          "factors": 20,
+          "reg": 0.02,
+          "epochs": 15,
+          "lr": 0.005
+        },
+        "ndcg": 0.0773930532248435,
+        "recall": 0.027961279423557885,
+        "rmse": 0.9017341703612645
+      },
+      {
+        "config": {
+          "factors": 20,
+          "reg": 0.02,
+          "epochs": 30,
+          "lr": 0.005
+        },
+        "ndcg": 0.09886782096681755,
+        "recall": 0.0380811070990738,
+        "rmse": 0.8968368552211715
+      },
+      {
+        "config": {
+          "factors": 20,
+          "reg": 0.08,
+          "epochs": 15,
+          "lr": 0.005
+        },
+        "ndcg": 0.053919378813658665,
+        "recall": 0.01566694438821974,
+        "rmse": 0.9149092628848292
+      },
+      {
+        "config": {
+          "factors": 20,
+          "reg": 0.08,
+          "epochs": 30,
+          "lr": 0.005
+        },
+        "ndcg": 0.062482689560249306,
+        "recall": 0.022525649487661142,
+        "rmse": 0.9003549522743778
+      },
+      {
+        "config": {
+          "factors": 50,
+          "reg": 0.02,
+          "epochs": 15,
+          "lr": 0.005
+        },
+        "ndcg": 0.08224771533559669,
+        "recall": 0.026526988078781493,
+        "rmse": 0.9020831366222528
+      },
+      {
+        "config": {
+          "factors": 50,
+          "reg": 0.02,
+          "epochs": 30,
+          "lr": 0.005
+        },
+        "ndcg": 0.09248641628716149,
+        "recall": 0.028066673335383267,
+        "rmse": 0.9112568410775601
+      },
+      {
+        "config": {
+          "factors": 50,
+          "reg": 0.08,
+          "epochs": 15,
+          "lr": 0.005
+        },
+        "ndcg": 0.053345294759636515,
+        "recall": 0.012712789775847045,
+        "rmse": 0.9124425431483932
+      },
+      {
+        "config": {
+          "factors": 50,
+          "reg": 0.08,
+          "epochs": 30,
+          "lr": 0.005
+        },
+        "ndcg": 0.07044857433716677,
+        "recall": 0.028414511296201175,
+        "rmse": 0.9004983336013087
+      }
+    ]
+  },
+  "baseline": {
+    "popularity": {
+      "ndcg": 0.17528656993731834,
+      "recall": 0.05219745129052281,
+      "rmse": 0.9740883926477382
+    },
+    "global_mean": {
+      "ndcg": 0.03021239754041199,
+      "recall": 0.00590606080908225,
+      "rmse": 1.1181280695973508
+    }
+  },
+  "coverage": {
+    "heldout_ratings": 150029,
+    "warm_ratings": 35120,
+    "unseen_user_only": 114865,
+    "unseen_movie_only": 18,
+    "both_unseen": 26,
+    "ranking_users": 475,
+    "eligible_positives": 18741,
+    "fitting_users": 4870,
+    "candidate_movies": 3633
+  },
+  "selection_metric": "validation NDCG@10, RMSE tie-break",
+  "tuning_seed": 17,
+  "hashes": {
+    "train": "2fdb35cf0d3ac30d81f46fc8a7b90787f3e259ce05d150a2fc73606ae3cb0d8a",
+    "validation": "937d06f60694b0cf6acfd60509721d368a6deddb884bfe19214c3c5a78512cc0"
+  }
+}
